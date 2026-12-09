@@ -162,6 +162,7 @@ Options (same for both scripts):
 | `--seed` | 12345 | random seed |
 
 Baseline (plain non-tiled backbone): `--eta 0 --opr_k 0`. Ablations: `--opr_k 0` (UHFC only) or `--eta 0` (OPR only).
+Experiments were run on an NVIDIA GeForce RTX 3090 GPU (24 GB VRAM).
 UHFC back-propagates through the frozen denoiser, so it needs a 24 GB GPU (about 22 GB peak for SeeSR at ×8).
 
 ## Acknowledgements
