@@ -165,6 +165,19 @@ Baseline (plain non-tiled backbone): `--eta 0 --opr_k 0`. Ablations: `--opr_k 0`
 Experiments were run on an NVIDIA GeForce RTX 3090 GPU (24 GB VRAM).
 UHFC back-propagates through the frozen denoiser, so it needs a 24 GB GPU (about 22 GB peak for SeeSR at ×8).
 
+## Contribution Statement
+
+### Junwei Yang
+- Research conceptualization and development of UHFC and OPR.
+- Code implementation, experiments, evaluation and results interpretation.
+- Initial proposal, technical revisions and final report preparation.
+- Presentation slide preparation and delivery (slides 8 onward).
+### Kanapoj Ngambenjavichaikul
+- Literature and reference searching, proposal review and revision.
+- Identification and comparative assessment of candidate datasets.
+- Presentation script preparation and delivery (slides 1–7).
+
+
 ## Acknowledgements
 
 [SeeSR](https://github.com/cswry/SeeSR), [DiffBIR](https://github.com/XPixelGroup/DiffBIR), and the Real-ESRGAN
